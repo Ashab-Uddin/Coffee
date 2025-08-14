@@ -62,7 +62,7 @@ function eraseCookie(name, path = '/') {
 function showCookieBannerIfNeeded() {
   const banner = document.getElementById('cookie-banner');
   if (banner) {
-    banner.classList.add('show'); // সবসময় দেখাও
+    banner.classList.add('show'); 
   }
 }
 
